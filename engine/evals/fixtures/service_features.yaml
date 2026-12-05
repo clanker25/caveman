@@ -1,0 +1,84 @@
+service:
+  name: checkout
+  owner: payments
+  database:
+    host: db.internal
+    port: 5432
+  feature_00:
+    enabled: true
+    rollout: 1
+  feature_01:
+    enabled: false
+    rollout: 0
+  feature_02:
+    enabled: true
+    rollout: 2
+  feature_03:
+    enabled: true
+    rollout: 4
+  feature_04:
+    enabled: false
+    rollout: 4
+  feature_05:
+    enabled: true
+    rollout: 5
+  feature_06:
+    enabled: true
+    rollout: 5
+  feature_07:
+    enabled: false
+    rollout: 8
+  feature_08:
+    enabled: true
+    rollout: 8
+  feature_09:
+    enabled: true
+    rollout: 9
+  feature_10:
+    enabled: true
+    rollout: 10
+  feature_11:
+    enabled: false
+    rollout: 11
+  feature_12:
+    enabled: true
+    rollout: 12
+  feature_13:
+    enabled: false
+    rollout: 13
+  feature_14:
+    enabled: true
+    rollout: 15
+  feature_15:
+    enabled: false
+    rollout: 14
+  feature_16:
+    enabled: false
+    rollout: 16
+  feature_17:
+    enabled: true
+    rollout: 17
+  feature_18:
+    enabled: true
+    rollout: 18
+  feature_19:
+    enabled: false
+    rollout: 19
+  feature_20:
+    enabled: true
+    rollout: 20
+  feature_21:
+    enabled: true
+    rollout: 21
+  feature_22:
+    enabled: true
+    rollout: 22
+  feature_23:
+    enabled: false
+    rollout: 23
+  feature_24:
+    enabled: true
+    rollout: 25
+  incident:
+    status: ERROR
+    action: rollback
